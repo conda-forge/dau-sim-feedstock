@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.6.0"
 
 package:
   name: dau-sim
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dau-sim/dau_sim-${{ version }}.tar.gz
-  sha256: 650612859f112970816143ea6fa2864e0c0b3681271e47af548404c41f9296b0
+  sha256: 06cd8a65389098f63fc249f822e1dd9ccf19e03b38fb91499b4b73a09f8446a9
 
 build:
   number: 0
